@@ -1,7 +1,7 @@
 # ACNP: Autonomous Campus Navigation Platform
 
-ACNP is an open-source autonomous driving stack for low-speed vehicles on private campuses: hilly
-roads, mixed pedestrian traffic and parking structures, at up to 25 km/h.
+ACNP is an open-source **3D navigation stack** for low-speed autonomous vehicles on private campuses:
+hilly roads, multi-level parking and mixed pedestrian traffic, at up to 25 km/h.
 
 It is a complete stack with its own architecture and interfaces, not a configuration of an existing
 navigation framework. Individual modules are either written here or adapted from open-source projects.
@@ -15,6 +15,7 @@ Planning and design documentation is in the [project wiki](https://github.com/pa
 
 ## Design principles
 
+- **3D throughout:** maps, localization and planning handle slopes and overlapping levels; no flat-world assumption.
 - **World-model centric:** perception writes to a semantic world model; planners and applications read from it.
 - **Middleware agnostic:** algorithms do not depend on a particular communication framework.
 - **Interface first:** contracts between subsystems are defined before their implementations.
