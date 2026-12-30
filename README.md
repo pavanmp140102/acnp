@@ -3,8 +3,8 @@
 ACNP is an open-source autonomous driving stack for low-speed vehicles on private campuses: hilly
 roads, mixed pedestrian traffic and parking structures, at up to 25 km/h.
 
-It is a complete stack with its own perception, localization, world model and planning. It is not a
-configuration of an existing navigation framework.
+It is a complete stack with its own architecture and interfaces, not a configuration of an existing
+navigation framework. Individual modules are either written here or adapted from open-source projects.
 
 Development is **simulation first**. The simulator stands in for the sensors and the drive-by-wire
 vehicle, behind the same interfaces that real hardware would use.
